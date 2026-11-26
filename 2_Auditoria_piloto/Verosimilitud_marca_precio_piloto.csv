@@ -1,0 +1,8 @@
+﻿Marca;Precio_regular_min_EUR;Precio_regular_max_EUR;Nivel_mas_proximo;Niveles_verosimiles;Niveles_excluidos_del_diseno;En_el_experimento
+Nude Project;89,00;99,00;95;75 y 95;35 y 55;Sí
+Scuffers;79,00;82,00;75;55, 75 y 95;35;Sí
+Pull&Bear;25,99;35,99;35;35 y 55;75 y 95;Sí
+Marca nueva (ficticia);—;—;—;35, 55, 75 y 95;Ninguno;Sí
+Yuxus;72,00;72,00;75;55, 75 y 95;—;No (solo auditoría)
+Zara;29,95;39,95;35;35 y 55;—;No (solo auditoría)
+Massimo Dutti;159,00;159,00;Fuera de rango (no cuenta para la cobertura);—;—;No (solo auditoría)
