@@ -10,7 +10,7 @@ Datos, código y documentación del anteproyecto del Trabajo Fin de Grado de **D
 |---|---|
 | `1_Fuentes_secundarias` | INE (gasto en vestido y calzado; hombres de 18 a 30 años por comunidad autónoma), The Hype List de Modaes y Google Trends (tres descargas, su promedio y controles). |
 | `2_Auditoria_piloto` | Auditoría piloto de 26 sudaderas de seis marcas, manual de codificación, doble codificación ciega y kappa. |
-| `3_Encuesta_y_diseno` | Borrador del cuestionario, diseño experimental (idefix), traducción inversa de las escalas y comprobación de la marca ficticia. |
+| `3_Encuesta_y_diseno` | Borrador del cuestionario, diseño experimental (idefix), ilustraciones de ejemplo de las tareas de elección, traducción inversa de las escalas y comprobación de la marca ficticia. |
 | `4_Scripts` | Scripts de R para promediar las descargas de Google Trends y calcular el kappa. |
 
 La descripción de cada archivo, su procedencia y sus limitaciones está en **[LEEME.txt](LEEME.txt)**.
@@ -31,4 +31,4 @@ Anteproyecto (entrega en Canvas: 4 de diciembre de 2026). Todavía no incluye la
 
 ## Fuentes y uso de IA
 
-Los datos secundarios proceden de fuentes públicas (INE, Modaes y Google Trends), citadas en `LEEME.txt`. Parte del trabajo se hizo con asistencia de IA (Claude, de Anthropic) y fue revisada por el autor; el detalle está en `LEEME.txt` y en la declaración de uso de IA de la memoria.
+Los datos secundarios proceden de fuentes públicas (INE, Modaes y Google Trends), citadas en `LEEME.txt`. Parte del trabajo se hizo con asistencia de IA (Claude Opus 5.5, de Anthropic): el apartado 6 de `LEEME.txt` enumera qué partes, y la memoria incluye la declaración de uso de IA según la taxonomía CRediT. Las decisiones y la responsabilidad académica corresponden al autor.

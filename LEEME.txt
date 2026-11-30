@@ -6,7 +6,8 @@ mercado español de moda casual masculina joven mediante experimentos de elecci�
 discreta y segmentación de consumidores
 Autor: Daniel González Sadri · Universidad Francisco de Vitoria
 Versión del paquete: 26 de noviembre de 2026 (revisión del autor, doble
-codificación, cuestionario 2.1 y tres descargas de Google Trends)
+codificación, cuestionario 2.1, tres descargas de Google Trends e
+ilustraciones de ejemplo)
 
 Este paquete acompaña a la memoria del anteproyecto (apartados 1.2 y 4.2–4.5).
 Contiene muestras reales de las fuentes secundarias y primarias, la documentación
@@ -189,6 +190,21 @@ Borrador_cuestionario_v2.1.docx
   en el original. La escala original es de 6 puntos y se usa la de 7 para
   homogeneizar el cuestionario.
 
+Ilustraciones_ejemplo/
+  Tres imágenes de ejemplo, originales y dibujadas con asistencia de IA
+  siguiendo las reglas del apartado 4.3: misma prenda, color y tejido, sin
+  motivos decorativos y con el nombre de la marca en una tipografía neutra, sin
+  reproducir logotipos.
+  - Ejemplo_tarea_bloque1_tarea1.png: la tarea 1 del bloque 1 tal como la vería
+    el participante (Ondrel, oversized, gráfico grande, 35 € frente a Scuffers,
+    relajada o boxy, sin logotipo, 75 €, y la opción de no comprar).
+  - Ejemplo_niveles_silueta.png: los tres niveles de silueta sobre la misma
+    figura de referencia, con la descripción que leerá el participante.
+  - Ejemplo_niveles_marca_visible.png: los tres niveles de marca visible con la
+    marca ficticia Ondrel (sin logotipo, logotipo pequeño y gráfico grande).
+  Las 27 ilustraciones definitivas se harán en diciembre de 2026 con las mismas
+  reglas.
+
 Traduccion_inversa_escalas_2026-11-24.csv
   Traducción inversa de las 26 frases de las escalas de necesidad de unicidad,
   influencia normativa e implicación con la moda. Una persona de lengua materna
@@ -251,8 +267,29 @@ Kappa_doble_codificacion.R
 
 5. QUÉ NO INCLUYE ESTE PAQUETE Y CUÁNDO SE INCORPORARÁ
 -------------------------------------------------------
-  - Ilustraciones del experimento (27 imágenes originales): diciembre de 2026.
+  - Las 27 ilustraciones definitivas del experimento: diciembre de 2026 (el
+    paquete incluye tres ejemplos en 3_Encuesta_y_diseno/Ilustraciones_ejemplo).
   - Piloto de la encuesta y actualización de priors: primera semana de enero de
     2027.
   - Respuestas de la encuesta: campo del 18/01/2027 al 19/02/2027.
   - Auditoría definitiva (censo): oleadas de enero y marzo de 2027.
+
+
+6. USO DE INTELIGENCIA ARTIFICIAL
+---------------------------------
+  Se usó Claude Opus 5.5 (Anthropic) en noviembre de 2026; la memoria lo declara
+  con la taxonomía CRediT. En este paquete, la IA intervino en:
+  - la primera codificación de la auditoría piloto (C1): el autor revisó las 26
+    filas y codificó seis a ciegas (C2), y el acuerdo está en
+    Kappa_resultados.csv;
+  - la extracción de las descargas y los controles de Google Trends desde la
+    página de la herramienta;
+  - los scripts de R: diseño experimental, kappa y promedio de Google Trends;
+  - los borradores del cuestionario y del manual de codificación;
+  - la consulta de TMview sobre la marca ficticia, que hizo el autor con su
+    apoyo;
+  - las tres ilustraciones de ejemplo;
+  - la redacción de este LÉEME y del README del repositorio.
+  La traducción inversa es humana: quien la hizo consultó puntualmente una
+  herramienta de IA (apartado 3). Las decisiones y la responsabilidad académica
+  corresponden al autor.
